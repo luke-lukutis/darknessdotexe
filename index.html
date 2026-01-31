@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ready?</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    background-color: #000;
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+  <div id="text"></div>
+
+  <script>
+    const message = "are you ready?";
+    const textElem = document.getElementById("text");
+    let index = 0;
+    const duration = 3000;
+    const intervalTime = duration / message.length;
+
+    const interval = setInterval(() => {
+      textElem.textContent += message[index];
+      index++;
+      if (index === message.length) {
+        clearInterval(interval);
+        setTimeout(() => {
+          window.location.href = "https://www.roblox.com/games/138244221969108/FNa-Fs-Absurdly-Long-Towers";
+        }, 500);
+      }
+    }, intervalTime);
+  </script>
+</body>
+</html>
